@@ -51,7 +51,7 @@
 
 ### Windows app (recommended)
 
-1. Download `Folio Setup 1.0.0.exe` from the [latest release](https://github.com/Gxmi2006/folio-pdf-reader/releases/latest).
+1. Download `Folio.Setup.1.0.0.exe` from the [latest release](https://github.com/Gxmi2006/folio-pdf-reader/releases/latest).
 2. Run it. Windows may show a blue "Windows protected your PC" box because the app is not signed with a paid certificate. Click **More info**, then **Run anyway**.
 3. To open PDFs in Folio when you double-click them: right-click a PDF, choose **Open with**, **Choose another app**, pick **Folio** and tick **Always**.
 
