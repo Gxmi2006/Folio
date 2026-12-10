@@ -2,3 +2,10 @@ node_modules/
 dist/
 marketing/
 *.log
+android/app/src/main/assets/www/
+android/app/src/main/res/drawable/ic_launcher.png
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+android/local.properties
